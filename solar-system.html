@@ -167,8 +167,8 @@
 
 <!-- bottom-left controls -->
 <div id="controls" class="panel">
-  <div class="label"><span>TIME SPEED</span><b id="speedVal">×+20</b></div>
-  <input type="range" id="speedSlider" min="-100" max="100" step="1" value="20">
+  <div class="label"><span>TIME SPEED</span><b id="speedVal">×+1</b></div>
+  <input type="range" id="speedSlider" min="-100" max="100" step="1" value="1">
   <div class="ticks"><span>−100</span><span>0</span><span>+100</span></div>
   <div class="label"><span>ZOOM</span><b id="zoomVal"><span id="zoomNum">×1.0</span></b></div>
   <div class="row">
@@ -584,7 +584,7 @@ const rgba = (c, a) => `rgba(${c[0]},${c[1]},${c[2]},${a})`;
 const st = {
   simDays: (START_DATE_MS - J2000_MS) / 86400000, // simulation starts 15 Aug 2026
   simDays0: 0,                                  // filled after init (for elapsed counter)
-  speed: 20,                                    // sim days per real second; negative = rewind
+  speed: 1,                                      // sim days per real second; negative = rewind
   cam:  { x:0, y:0, zoom:1 },                   // actual camera
   camT: { x:0, y:0, zoom:1 },                   // smoothed target
   tilt: 1, tiltT: 1,                            // 1 = perspective view, 0 = top-down
